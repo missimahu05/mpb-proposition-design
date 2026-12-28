@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Site en maintenance | MPB</title>
+  <meta name="robots" content="noindex">
+  <link rel="icon" href="https://cdn.mpbenin.com/logo/favicon/favicon.ico" sizes="16x16 32x32 48x48">
+  <link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png">
+  <link rel="preload" href="/assets/fonts/lexend-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/assets/css/message.css">
+</head>
+<body>
+  <!-- Page statique servie directement par nginx (HTTP 503) quand /tmp/maintenance existe dans le conteneur -->
+  <div class="auth">
+    <div class="auth__card">
+      <img class="auth__logo" src="https://cdn.mpbenin.com/logo/logo-couleur.svg" width="640" height="472" alt="Mouvement Patriotique du Bénin">
+
+      <main class="auth__main">
+        <h1>Site en maintenance</h1>
+        <p class="auth__intro">Nous améliorons le site. Il sera de nouveau disponible très bientôt.</p>
+      </main>
+    </div>
+    <p class="auth__help">Une question ? <a href="mailto:contact@mpbenin.com">contact@mpbenin.com</a></p>
+  </div>
+</body>
+</html>

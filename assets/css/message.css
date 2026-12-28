@@ -1,0 +1,75 @@
+/* Pages 404.html et maintenance.html : carte centrée, comme les pages de connexion du backoffice */
+
+@font-face {
+  font-family: "Lexend";
+  src: url("../fonts/lexend-latin-ext.woff2") format("woff2");
+  font-weight: 100 900;
+  font-display: swap;
+  unicode-range: U+0100-02BA, U+1E00-1E9F, U+20A0-20AB, U+20AD-20C0;
+}
+@font-face {
+  font-family: "Lexend";
+  src: url("../fonts/lexend-latin.woff2") format("woff2");
+  font-weight: 100 900;
+  font-display: swap;
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02C6, U+02DA, U+02DC, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212;
+}
+
+:root {
+  --navy: #003466;
+  --blue: #0265cb;
+  --text: #1c2733;
+  --muted: #526071;
+  --white: #fff;
+  --radius: .5rem;
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0;
+  font-family: "Lexend", system-ui, sans-serif;
+  font-size: 1rem;
+  font-weight: 300;
+  line-height: 1.55;
+  color: var(--text);
+  background: var(--white);
+}
+h1, h2, p, ul { margin: 0; }
+img { display: block; max-width: 100%; }
+button, input, select, textarea { font: inherit; color: inherit; }
+[hidden] { display: none !important; }
+a { color: var(--navy); font-weight: 500; text-underline-offset: .2em; }
+:focus-visible { outline: 3px solid var(--blue); outline-offset: 2px; }
+
+.btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  min-height: 3.25rem;
+  padding: .5rem 1.5rem;
+  border: 0;
+  border-radius: var(--radius);
+  background: var(--navy);
+  color: var(--white);
+  font-weight: 500;
+  cursor: pointer;
+}
+.btn:hover { background: #00468a; }
+
+.auth { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 1.75rem; min-height: 100vh; min-height: 100dvh; padding: 2rem 1rem; background: #edf2f7 url("../img/fond-connexion.svg") right bottom / cover no-repeat; }
+.auth__card { width: 100%; max-width: 31rem; padding: 3rem; border-radius: .75rem; background: var(--white); }
+.auth__logo { width: 7rem; height: auto; }
+.auth__main { padding: 2rem 0 0; }
+.auth__main h1 { font-size: 2rem; font-weight: 600; line-height: 1.2; color: var(--navy); }
+.auth__code { margin-bottom: .5rem; font-weight: 500; color: var(--muted); }
+.auth__intro { margin: .75rem 0 2rem; }
+.auth__intro:last-child { margin-bottom: 0; }
+.auth__main a.btn { margin-top: 1.5rem; text-decoration: none; }
+.auth__help { font-size: .9375rem; text-align: center; }
+@media (max-width: 639px) {
+  .auth { justify-content: flex-start; }
+  .auth__card { padding: 1.75rem 1.25rem; }
+  .auth__logo { width: 5.5rem; }
+}
